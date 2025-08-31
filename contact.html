@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - CHW</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <a href="index.html" class="logo">
+                    <span class="logo__icon">🤱</span>
+                    <div class="logo__text">
+                        <div class="logo__primary">CHW</div>
+                        <div class="logo__secondary">COMMUNITY HEART & WELLNESS</div>
+                    </div>
+                </a>
+            </div>
+            
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu">
+                <li><a href="about.html" class="nav-link">ABOUT</a></li>
+                <li><a href="services.html" class="nav-link">SERVICES</a></li>
+                <li><a href="circles.html" class="nav-link">CIRCLES</a></li>
+                <li><a href="resources.html" class="nav-link">RESOURCES</a></li>
+                <li><a href="contact.html" class="nav-link active">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header__background" style="background-image: url('https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1600&h=800&fit=crop&auto=format')"></div>
+        <div class="page-header__overlay"></div>
+        
+        <div class="page-header__content">
+            <h1 class="page-header__title">Work With Us</h1>
+            <p class="page-header__subtitle">Let's connect to see how we can support your journey</p>
+        </div>
+    </section>
+
+    <!-- Contact Introduction -->
+    <section class="contact-intro section">
+        <div class="container">
+            <div class="intro-content text-center mb-16 animate-on-scroll">
+                <h2>Let's Connect</h2>
+                <p class="text-large">I'd love to hear from you and learn about your journey. Every woman's path is unique, and I'm here to support you wherever you are.</p>
+            </div>
+            
+            <div class="connection-options grid grid--3 stagger-children">
+                <div class="option-card card animate-on-scroll">
+                    <div class="card__body text-center">
+                        <div class="option-card__icon">☕</div>
+                        <h3>Discovery Call</h3>
+                        <p>Schedule a free 30-minute conversation to explore how we might work together</p>
+                        <a href="#contact-form" class="btn btn--outline">Schedule Call</a>
+                    </div>
+                </div>
+                
+                <div class="option-card card animate-on-scroll">
+                    <div class="card__body text-center">
+                        <div class="option-card__icon">💌</div>
+                        <h3>Send a Message</h3>
+                        <p>Share your story and questions through our contact form</p>
+                        <a href="#contact-form" class="btn btn--outline">Send Message</a>
+                    </div>
+                </div>
+                
+                <div class="option-card card animate-on-scroll">
+                    <div class="card__body text-center">
+                        <div class="option-card__icon">📧</div>
+                        <h3>Email Directly</h3>
+                        <p>Reach out directly for immediate questions or concerns</p>
+                        <a href="mailto:hello@chw-wellness.com" class="btn btn--outline">Email Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Contact Form -->
+    <section id="contact-form" class="contact-main section">
+        <div class="container">
+            <div class="contact-grid grid grid--2">
+                <div class="contact-form-section animate-on-scroll">
+                    <div class="contact-form-card card card--elevated">
+                        <div class="card__header">
+                            <h2>Get In Touch</h2>
+                            <p class="text-large">Contact me to set up a free discovery call to see if we are a good match!</p>
+                        </div>
+                        
+                        <div class="card__body">
+                            <form class="contact-form">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="name">Name *</label>
+                                        <input type="text" id="name" name="name" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="email">Email *</label>
+                                        <input type="email" id="email" name="email" required>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="phone">Phone (Optional)</label>
+                                    <input type="tel" id="phone" name="phone">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="interest">What are you interested in? *</label>
+                                    <select id="interest" name="interest" required>
+                                        <option value="">Please select...</option>
+                                        <option value="birth-attendant">Birth Attendant Services</option>
+                                        <option value="coaching">Coaching & Support</option>
+                                        <option value="circles">Women's Circles</option>
+                                        <option value="discovery-call">Discovery Call</option>
+                                        <option value="general">General Inquiry</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="stage">Where are you in your journey?</label>
+                                    <select id="stage" name="stage">
+                                        <option value="">Please select...</option>
+                                        <option value="preconception">Preconception/Trying to Conceive</option>
+                                        <option value="pregnant">Currently Pregnant</option>
+                                        <option value="postpartum">Postpartum</option>
+                                        <option value="cycling">Regular Cycling</option>
+                                        <option value="perimenopause">Perimenopause</option>
+                                        <option value="menopause">Menopause</option>
+                                        <option value="other">Other/Prefer not to say</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label>When are you looking to start?</label>
+                                    <div class="radio-group">
+                                        <label class="radio-label">
+                                            <input type="radio" name="timeline" value="immediately">
+                                            <span class="radio-custom"></span>
+                                            Immediately
+                                        </label>
+                                                                                <label class="radio-label">
+                                            <input type="radio" name="timeline" value="immediately">
+                                            <span class="radio-custom"></span>
+                                            Immediately
+                                        </label>
+                                        <label class="radio-label">
+                                            <input type="radio" name="timeline" value="1-3-months">
+                                            <span class="radio-custom"></span>
+                                            1-3 months
+                                        </label>
+                                        <label class="radio-label">
+                                            <input type="radio" name="timeline" value="3-6-months">
+                                            <span class="radio-custom"></span>
+                                            3-6 months
+                                        </label>
+                                        <label class="radio-label">
+                                            <input type="radio" name="timeline" value="exploring">
+                                            <span class="radio-custom"></span>
+                                            Just exploring
+                                        </label>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="message">Tell us about yourself and your needs *</label>
+                                    <textarea id="message" name="message" rows="6" required placeholder="Share what brings you here, what you're seeking, and any questions you have..."></textarea>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="hear-about">How did you hear about us?</label>
+                                    <select id="hear-about" name="hear-about">
+                                        <option value="">Please select...</option>
+                                        <option value="google">Google Search</option>
+                                        <option value="social-media">Social Media</option>
+                                        <option value="friend-referral">Friend/Referral</option>
+                                        <option value="healthcare-provider">Healthcare Provider</option>
+                                        <option value="birth-community">Birth Community</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                
+                                <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+                            </form>
+                        </div>
+                        
+                        <div class="card__footer">
+                            <p class="text-small text-center">* Required fields. We'll respond within 24 hours. Your information is kept confidential.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-info-section animate-on-scroll">
+                    <div class="contact-info-card card">
+                        <div class="card__header">
+                            <h3>Connect With Krista</h3>
+                            <p>I believe in taking time to really understand each woman's unique journey and needs. That's why I offer a free discovery call to see if we're a good fit.</p>
+                        </div>
+                        
+                        <div class="card__body">
+                            <div class="contact-details">
+                                <div class="contact-detail">
+                                    <div class="contact-detail__icon">📧</div>
+                                    <div class="contact-detail__info">
+                                        <div class="contact-detail__label">Email</div>
+                                        <div class="contact-detail__value">hello@chw-wellness.com</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-detail">
+                                    <div class="contact-detail__icon">📍</div>
+                                    <div class="contact-detail__info">
+                                        <div class="contact-detail__label">Serving</div>
+                                        <div class="contact-detail__value">Chicago Area & Online Worldwide</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-detail">
+                                    <div class="contact-detail__icon">⏰</div>
+                                    <div class="contact-detail__info">
+                                        <div class="contact-detail__label">Response Time</div>
+                                        <div class="contact-detail__value">Within 24 hours</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="values-reminder mt-8">
+                                <h4>What to Expect</h4>
+                                <ul class="expectation-list">
+                                    <li>Compassionate, non-judgmental support</li>
+                                    <li>Holistic approach to your wellbeing</li>
+                                    <li>Respect for your choices and autonomy</li>
+                                    <li>Evidence-based natural approaches</li>
+                                    <li>Community and sisterhood focus</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="card__footer">
+                            <div class="disclaimer-box">
+                                <p><em><strong>Please note:</strong> Krista is not a medical professional. Services provided are for educational and support purposes only. Always consult with your healthcare provider for medical concerns.</em></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section section">
+        <div class="container">
+            <h2 class="text-center mb-16 animate-on-scroll">Frequently Asked Questions</h2>
+            
+            <div class="faq-grid grid grid--2 stagger-children">
+                <div class="faq-item card animate-on-scroll">
+                    <div class="faq-question">
+                        <h3>What happens in a discovery call?</h3>
+                    </div>
+                    <div class="card__body">
+                        <p>Our discovery call is a relaxed 30-minute conversation where we get to know each other. I'll learn about your journey, needs, and goals, while you can ask questions about my approach and services. There's no pressure - it's simply to see if we're a good fit to work together.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item card animate-on-scroll">
+                    <div class="faq-question">
+                        <h3>Do you work with first-time mothers?</h3>
+                    </div>
+                    <div class="card__body">
+                        <p>Absolutely! I love supporting first-time mothers through their matrescence journey. Whether you're pregnant with your first baby or new to motherhood, I provide education, emotional support, and practical guidance tailored to your unique needs.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item card animate-on-scroll">
+                    <div class="faq-question">
+                        <h3>What if I'm not sure what I need?</h3>
+                    </div>
+                    <div class="card__body">
+                        <p>That's perfectly normal and exactly what our discovery call is for! Many women reach out feeling uncertain about what support they need. We'll explore together what might be most helpful for your situation and stage of life.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item card animate-on-scroll">
+                    <div class="faq-question">
+                        <h3>Do you offer virtual support?</h3>
+                    </div>
+                    <div class="card__body">
+                        <p>Yes! While I love in-person connection, I offer virtual coaching sessions, consultations, and will have online women's circles available. This allows me to support women worldwide who resonate with this approach.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item card animate-on-scroll">
+                    <div class="faq-question">
+                        <h3>What are your rates?</h3>
+                    </div>
+                    <div class="card__body">
+                        <p>Investment varies depending on the type and length of support you're seeking. I believe in making support accessible and offer payment plans when needed. We'll discuss rates during our discovery call once I understand your specific needs.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item card animate-on-scroll">
+                    <div class="faq-question">
+                        <h3>How far in advance should I reach out?</h3>
+                    </div>
+                    <div class="card__body">
+                        <p>The sooner, the better! For birth support, I recommend reaching out in your second trimester if possible. For other services, I can often accommodate more immediate needs, but early contact allows us more time to build our relationship.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo__icon">🤱</span>
+                        <div class="logo__text">
+                            <div class="logo__primary">CHW</div>
+                            <div class="logo__secondary">COMMUNITY HEART & WELLNESS</div>
+                        </div>
+                    </a>
+                    <p>Walking with women from menarche to menopause and beyond.</p>
+                </div>
+                
+                <div class="footer__section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Birth Attendant</a></li>
+                        <li><a href="services.html">Coaching & Support</a></li>
+                        <li><a href="circles.html">Women's Circles</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h4>Community</h4>
+                    <ul>
+                        <li><a href="circles.html">Join a Circle</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="contact.html">Work With Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p>© 2025 CHW - Community Heart & Wellness. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+

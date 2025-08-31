@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circles - CHW</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <a href="index.html" class="logo">
+                    <span class="logo__icon">🤱</span>
+                    <div class="logo__text">
+                        <div class="logo__primary">CHW</div>
+                        <div class="logo__secondary">COMMUNITY HEART & WELLNESS</div>
+                    </div>
+                </a>
+            </div>
+            
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu">
+                <li><a href="about.html" class="nav-link">ABOUT</a></li>
+                <li><a href="services.html" class="nav-link">SERVICES</a></li>
+                <li><a href="circles.html" class="nav-link active">CIRCLES</a></li>
+                <li><a href="resources.html" class="nav-link">RESOURCES</a></li>
+                <li><a href="contact.html" class="nav-link">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header__background" style="background-image: url('https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?w=1600&h=800&fit=crop&auto=format')"></div>
+        <div class="page-header__overlay"></div>
+        
+        <div class="page-header__content">
+            <h1 class="page-header__title">Women's Circles</h1>
+            <p class="page-header__subtitle">Community, sisterhood, and sacred connection</p>
+        </div>
+    </section>
+
+    <!-- Circles Introduction -->
+    <section class="circles-intro section">
+        <div class="container container-narrow">
+            <div class="intro-content text-center animate-on-scroll">
+                <h2>Come Join Our Community</h2>
+                <p class="text-large mb-12">Whether you are a maiden, mother, or crone, our community welcomes you in sisterhood. We believe in the importance of community, women learning from, supporting, and inspiring each other.</p>
+                
+                <div class="community-values grid grid--3 stagger-children">
+                    <div class="value-card card animate-on-scroll">
+                        <div class="value-card__icon">👁️</div>
+                        <h3>Witness</h3>
+                        <p>See and be seen in your truth</p>
+                    </div>
+                    
+                    <div class="value-card card animate-on-scroll">
+                        <div class="value-card__icon">👂</div>
+                        <h3>Listen</h3>
+                        <p>Hear and be heard with compassion</p>
+                    </div>
+                    
+                    <div class="value-card card animate-on-scroll">
+                        <div class="value-card__icon">🤗</div>
+                        <h3>Support</h3>
+                        <p>Hold and be held in sacred space</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coming Soon Section -->
+    <section class="circles-section section">
+        <div class="container">
+            <div class="coming-soon__header text-center mb-16 animate-on-scroll">
+                <h2>Launching May 2025</h2>
+                <p class="text-large">Local in-person and worldwide online options available</p>
+            </div>
+            
+            <div class="circles-grid grid grid--2 stagger-children">
+                <div class="circle-card circle-card--featured animate-on-scroll">
+                    <div class="circle-card__header">
+                        <div class="circle-card__icon">🌙</div>
+                        <h3 class="circle-card__title">CHW Women's Circle</h3>
+                        <div class="circle-card__badge">Monthly</div>
+                    </div>
+                    <div class="circle-card__content">
+                        <p class="circle-card__description">Our flagship monthly gathering for connection, support, and sisterhood. A sacred space to share, learn, and grow together.</p>
+                        <ul class="circle-features">
+                            <li>Monthly in-person gatherings</li>
+                            <li>Online participation available</li>
+                            <li>Seasonal ceremonies and rituals</li>
+                            <li>Community support network</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="circle-card animate-on-scroll">
+                    <div class="circle-card__header">
+                        <div class="circle-card__icon">📅</div>
+                        <h3 class="circle-card__title">Cycle Study Groups</h3>
+                        <div class="circle-card__badge">Weekly</div>
+                    </div>
+                    <div class="circle-card__content">
+                        <p class="circle-card__description">Deep dive into menstrual wisdom, cycle tracking, and understanding your body's natural rhythms.</p>
+                        <ul class="circle-features">
+                            <li>Chart your cycle together</li>
+                            <li>Learn cycle-syncing practices</li>
+                            <li>Share experiences and insights</li>
+                            <li>Build cyclical awareness</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="circle-card animate-on-scroll">
+                    <div class="circle-card__header">
+                        <div class="circle-card__icon">👶</div>
+                        <h3 class="circle-card__title">Mothering Circles</h3>
+                        <div class="circle-card__badge">Bi-weekly</div>
+                    </div>
+                    <div class="circle-card__content">
+                        <p class="circle-card__description">Supporting mothers to parent in tune with their cycles and honor their matrescence journey.</p>
+                        <ul class="circle-features">
+                            <li>Matrescence support</li>
+                            <li>Cyclical parenting strategies</li>
+                            <li>Mother-to-mother wisdom</li>
+                            <li>Childcare available</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="circle-card animate-on-scroll">
+                    <div class="circle-card__header">
+                        <div class="circle-card__icon">🌅</div>
+                        <h3 class="circle-card__title">Menopause Wisdom</h3>
+                        <div class="circle-card__badge">Monthly</div>
+                    </div>
+                    <div class="circle-card__content">
+                        <p class="circle-card__description">Embracing the gifts and wisdom of menopause as a sacred transition and time of power.</p>
+                        <ul class="circle-features">
+                            <li>Navigate symptoms naturally</li>
+                            <li>Embrace your wisdom years</li>
+                            <li>Connect with other wise women</li>
+                            <li>Ceremonial transitions</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="circle-card animate-on-scroll">
+                    <div class="circle-card__header">
+                        <div class="circle-card__icon">🌱</div>
+                        <h3 class="circle-card__title">Fertility Support</h3>
+                        <div class="circle-card__badge">Monthly</div>
+                    </div>
+                    <div class="circle-card__content">
+                        <p class="circle-card__description">Preconception and natural fertility guidance for those trying to conceive or struggling with fertility.</p>
+                        <ul class="circle-features">
+                            <li>Natural fertility methods</li>
+                            <li>Emotional support</li>
+                            <li>Holistic preconception care</li>
+                            <li>Partner inclusion welcome</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="circle-card animate-on-scroll">
+                    <div class="circle-card__header">
+                        <div class="circle-card__icon">🎭</div>
+                        <h3 class="circle-card__title">Ceremonies & Rituals</h3>
+                        <div class="circle-card__badge">Seasonal</div>
+                    </div>
+                    <div class="circle-card__content">
+                        <p class="circle-card__description">Sacred ceremonies to honor life transitions, seasonal changes, and women's rites of passage.</p>
+                        <ul class="circle-features">
+                            <li>Menarche ceremonies</li>
+                            <li>Menopause celebrations</li>
+                            <li>Seasonal rituals</li>
+                            <li>Life transition support</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Offerings -->
+    <section class="additional-offerings section">
+        <div class="container">
+            <h2 class="text-center mb-16 animate-on-scroll">Other Gatherings</h2>
+            
+            <div class="offerings-grid grid grid--3 stagger-children">
+                <div class="offering-card card animate-on-scroll">
+                    <div class="offering-card__image" style="background-image: url('https://images.unsplash.com/photo-1544148103-0773bf10d330?w=600&h=300&fit=crop&auto=format')"></div>
+                    <div class="card__body">
+                        <h3>Women's Dinners</h3>
+                        <p>Intimate gatherings over nourishing meals to build deeper connections and friendships.</p>
+                    </div>
+                </div>
+                
+                <div class="offering-card card animate-on-scroll">
+                    <div class="offering-card__image" style="background-image: url('https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=600&h=300&fit=crop&auto=format')"></div>
+                    <div class="card__body">
+                        <h3>Village Prenatals</h3>
+                        <p>Community-supported prenatal care where women support women through pregnancy.</p>
+                    </div>
+                </div>
+                
+                <div class="offering-card card animate-on-scroll">
+                    <div class="offering-card__image" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&h=300&fit=crop&auto=format')"></div>
+                    <div class="card__body">
+                        <h3>Retreats</h3>
+                        <p>Immersive experiences in nature to deepen your connection to yourself and sisterhood.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join Waitlist -->
+    <section class="join-waitlist section">
+        <div class="container container-narrow">
+            <div class="waitlist-card card card--elevated animate-on-scroll">
+                <div class="card__header text-center">
+                    <h2>Join Our Waitlist</h2>
+                    <p class="text-large">Be the first to know when circles open and receive early access to registration.</p>
+                </div>
+                
+                <div class="card__body">
+                    <form class="waitlist-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="circles-interest">Which circles interest you most?</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interests" value="monthly-circle">
+                                    <span class="checkbox-custom"></span>
+                                    CHW Women's Circle
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interests" value="cycle-study">
+                                    <span class="checkbox-custom"></span>
+                                    Cycle Study Groups
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interests" value="mothering">
+                                    <span class="checkbox-custom"></span>
+                                    Mothering Circles
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interests" value="menopause">
+                                    <span class="checkbox-custom"></span>
+                                    Menopause Wisdom
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interests" value="fertility">
+                                    <span class="checkbox-custom"></span>
+                                    Fertility Support
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interests" value="ceremonies">
+                                    <span class="checkbox-custom"></span>
+                                    Ceremonies & Rituals
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="location-preference">Location Preference</label>
+                            <div class="radio-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="location" value="in-person" required>
+                                    <span class="radio-custom"></span>
+                                    In-Person (Local)
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="location" value="online" required>
+                                    <span class="radio-custom"></span>
+                                    Online
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="location" value="both" required>
+                                    <span class="radio-custom"></span>
+                                    Both Options
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Tell us about your journey and what you're seeking</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Share what draws you to women's circles and community..."></textarea>
+                        </div>
+                        
+                                                <button type="submit" class="btn btn--primary btn--full">Join Waitlist</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo__icon">🤱</span>
+                        <div class="logo__text">
+                            <div class="logo__primary">CHW</div>
+                            <div class="logo__secondary">COMMUNITY HEART & WELLNESS</div>
+                        </div>
+                    </a>
+                    <p>Walking with women from menarche to menopause and beyond.</p>
+                </div>
+                
+                <div class="footer__section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Birth Attendant</a></li>
+                        <li><a href="services.html">Coaching & Support</a></li>
+                        <li><a href="circles.html">Women's Circles</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h4>Community</h4>
+                    <ul>
+                        <li><a href="circles.html">Join a Circle</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="contact.html">Work With Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p>© 2025 CHW - Community Heart & Wellness. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+

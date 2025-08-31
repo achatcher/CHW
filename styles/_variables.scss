@@ -1,0 +1,152 @@
+/*--------------------------------------------------------------
+# Variables - CHW Boutique Feminine Theme
+--------------------------------------------------------------*/
+
+// Color Palette - SCSS Variables
+$pomegranate-deep: #7A2B3A;        // Deep pomegranate (primary)
+$pomegranate-medium: #A04B5C;      // Medium pomegranate
+$pomegranate-light: #C67888;       // Light pomegranate
+$pomegranate-blush: #E8B4C4;       // Soft pomegranate blush
+$pomegranate-whisper: #F5E8EC;     // Barely-there pomegranate
+
+// Nature Supporting Colors
+$sage-deep: #556B56;               // Deep sage green
+$sage-medium: #7A8B6B;             // Medium sage
+$sage-light: #A8C098;              // Light sage
+$sage-whisper: #EEF2EA;            // Barely-there sage
+
+// Sophisticated Neutrals
+$cream-pure: #FDFBF9;              // Pure cream background
+$cream-warm: #FAF6F2;              // Warm cream
+$linen: #F7F3F0;                   // Natural linen
+$pearl: #F0ECE8;                   // Pearl gray
+$stone: #D4CFC8;                   // Warm stone
+$charcoal: #3A3632;                // Sophisticated charcoal
+$ink: #2A2622;                     // Deep ink for text
+$white: #FFFFFF;                   // Pure white
+
+// Typography
+$font-primary: 'Cormorant Garamond', serif;
+$font-secondary: 'Inter', sans-serif;
+$font-accent: 'Dancing Script', cursive;
+
+// Font Weights
+$font-light: 300;
+$font-regular: 400;
+$font-medium: 500;
+$font-semibold: 600;
+$font-bold: 700;
+
+// Typography Scale
+$text-xs: 0.75rem;      // 12px
+$text-sm: 0.875rem;     // 14px
+$text-base: 1rem;       // 16px
+$text-lg: 1.125rem;     // 18px
+$text-xl: 1.25rem;      // 20px
+$text-2xl: 1.5rem;      // 24px
+$text-3xl: 1.875rem;    // 30px
+$text-4xl: 2.25rem;     // 36px
+$text-5xl: 3rem;        // 48px
+$text-6xl: 3.75rem;     // 60px
+
+// Spacing Scale (8px base)
+$space-1: 0.25rem;      // 4px
+$space-2: 0.5rem;       // 8px
+$space-3: 0.75rem;      // 12px
+$space-4: 1rem;         // 16px
+$space-5: 1.25rem;      // 20px
+$space-6: 1.5rem;       // 24px
+$space-8: 2rem;         // 32px
+$space-10: 2.5rem;      // 40px
+$space-12: 3rem;        // 48px
+$space-16: 4rem;        // 64px
+$space-20: 5rem;        // 80px
+$space-24: 6rem;        // 96px
+$space-32: 8rem;        // 128px
+
+// Breakpoints
+$mobile: 640px;
+$tablet: 768px;
+$desktop: 1024px;
+$large: 1280px;
+
+// Layout
+$header-height: 85px;
+$container-max: 1200px;
+$content-max: 800px;
+$grid-gap: 2rem;
+$section-padding: 5rem;
+
+// Border Radius
+$border-radius-sm: 6px;
+$border-radius-md: 12px;
+$border-radius-lg: 18px;
+$border-radius-xl: 24px;
+$border-radius-xxl: 32px;
+
+// Transitions & Animations
+$transition-quick: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+$transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+$transition-elegant: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+
+// Shadows & Depth
+$shadow-whisper: 0 1px 3px rgba(122, 43, 58, 0.08);
+$shadow-soft: 0 4px 12px rgba(122, 43, 58, 0.12);
+$shadow-medium: 0 8px 24px rgba(122, 43, 58, 0.15);
+$shadow-dramatic: 0 16px 40px rgba(122, 43, 58, 0.20);
+$shadow-glow: 0 0 20px rgba(122, 43, 58, 0.15);
+
+// CSS Custom Properties (for runtime access)
+:root {
+    // Colors
+    --pomegranate-deep: #{$pomegranate-deep};
+    --pomegranate-medium: #{$pomegranate-medium};
+    --pomegranate-light: #{$pomegranate-light};
+    --pomegranate-blush: #{$pomegranate-blush};
+    --pomegranate-whisper: #{$pomegranate-whisper};
+    
+    --sage-deep: #{$sage-deep};
+    --sage-medium: #{$sage-medium};
+    --sage-light: #{$sage-light};
+    --sage-whisper: #{$sage-whisper};
+    
+    --cream-pure: #{$cream-pure};
+    --cream-warm: #{$cream-warm};
+    --linen: #{$linen};
+    --pearl: #{$pearl};
+    --stone: #{$stone};
+    --charcoal: #{$charcoal};
+    --ink: #{$ink};
+    --white: #{$white};
+    
+    // Typography
+    --font-primary: #{$font-primary};
+    --font-secondary: #{$font-secondary};
+    --font-accent: #{$font-accent};
+    
+    // Layout
+    --header-height: #{$header-height};
+    --container-max: #{$container-max};
+    --content-max: #{$content-max};
+    --grid-gap: #{$grid-gap};
+    --section-padding: #{$section-padding};
+    
+    // Border Radius
+    --border-radius-sm: #{$border-radius-sm};
+    --border-radius-md: #{$border-radius-md};
+    --border-radius-lg: #{$border-radius-lg};
+    --border-radius-xl: #{$border-radius-xl};
+    --border-radius-xxl: #{$border-radius-xxl};
+    
+    // Transitions
+    --transition-quick: #{$transition-quick};
+    --transition-smooth: #{$transition-smooth};
+    --transition-elegant: #{$transition-elegant};
+    
+    // Shadows
+    --shadow-whisper: #{$shadow-whisper};
+    --shadow-soft: #{$shadow-soft};
+    --shadow-medium: #{$shadow-medium};
+    --shadow-dramatic: #{$shadow-dramatic};
+    --shadow-glow: #{$shadow-glow};
+}

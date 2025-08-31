@@ -1,0 +1,245 @@
+// Responsive breakpoints
+@mixin mobile-only {
+    @media (max-width: #{$mobile - 1px}) {
+        @content;
+    }
+}
+
+@mixin tablet-only {
+    @media (min-width: #{$mobile}) and (max-width: #{$tablet - 1px}) {
+        @content;
+    }
+}
+
+@mixin tablet-up {
+    @media (min-width: #{$tablet}) {
+        @content;
+    }
+}
+
+@mixin desktop-up {
+    @media (min-width: #{$desktop}) {
+        @content;
+    }
+}
+
+@mixin large-up {
+    @media (min-width: #{$large}) {
+        @content;
+    }
+}
+
+// Layout mixins
+@mixin container {
+    max-width: $container-max;
+    margin: 0 auto;
+    padding-left: $space-6;
+    padding-right: $space-6;
+    
+    @include mobile-only {
+        padding-left: $space-4;
+        padding-right: $space-4;
+    }
+}
+
+@mixin flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@mixin flex-between {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+@mixin absolute-cover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+// Typography mixins
+@mixin heading-1 {
+    font-family: $font-primary;
+    font-weight: $font-bold;
+    font-size: clamp(2.5rem, 5vw, 3.75rem);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: $pomegranate-deep;
+}
+
+@mixin heading-2 {
+    font-family: $font-primary;
+    font-weight: $font-semibold;
+    font-size: clamp(1.875rem, 4vw, 2.5rem);
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    color: $pomegranate-deep;
+}
+
+@mixin heading-3 {
+    font-family: $font-primary;
+    font-weight: $font-medium;
+    font-size: clamp(1.5rem, 3vw, 1.875rem);
+    line-height: 1.3;
+    color: $pomegranate-medium;
+}
+
+@mixin body-large {
+    font-family: $font-secondary;
+    font-weight: $font-regular;
+    font-size: $text-lg;
+    line-height: 1.6;
+    color: $pomegranate-medium;
+}
+
+@mixin body-regular {
+    font-family: $font-secondary;
+    font-weight: $font-regular;
+    font-size: $text-base;
+    line-height: 1.7;
+    color: $charcoal;
+}
+
+@mixin label-text {
+    font-family: $font-secondary;
+    font-weight: $font-medium;
+    font-size: $text-sm;
+    line-height: 1.4;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: $pomegranate-deep;
+}
+
+// Button mixins
+@mixin btn-base {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: $space-2;
+    padding: $space-4 $space-6;
+    font-family: $font-secondary;
+    font-size: $text-sm;
+    font-weight: $font-semibold;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-decoration: none;
+    border: 2px solid transparent;
+    border-radius: $border-radius-lg;
+    cursor: pointer;
+    transition: $transition-smooth;
+    position: relative;
+    overflow: hidden;
+    white-space: nowrap;
+    
+    &:focus {
+        outline: none;
+        box-shadow: 0 0 0 3px rgba(122, 43, 58, 0.2);
+    }
+}
+
+@mixin btn-primary {
+    @include btn-base;
+    background: linear-gradient(135deg, $pomegranate-deep, $pomegranate-medium);
+    color: $white;
+    border-color: $pomegranate-deep;
+    box-shadow: $shadow-soft;
+    
+    &:hover {
+        background: linear-gradient(135deg, $pomegranate-medium, $pomegranate-light);
+        transform: translateY(-2px);
+        box-shadow: $shadow-medium;
+    }
+    
+    &:active {
+        transform: translateY(0);
+        box-shadow: $shadow-whisper;
+    }
+}
+
+@mixin btn-secondary {
+    @include btn-base;
+    background-color: transparent;
+    color: $pomegranate-deep;
+    border-color: $pomegranate-deep;
+    
+    &:hover {
+        background-color: $pomegranate-deep;
+        color: $white;
+        transform: translateY(-2px);
+        box-shadow: $shadow-soft;
+    }
+}
+
+@mixin btn-outline {
+    @include btn-base;
+    background-color: transparent;
+    color: $pomegranate-medium;
+    border-color: $pomegranate-light;
+    
+    &:hover {
+        background-color: $pomegranate-whisper;
+        border-color: $pomegranate-medium;
+        color: $pomegranate-deep;
+    }
+}
+
+// Background image mixins
+@mixin bg-image($url) {
+    background-image: url($url);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+@mixin overlay($color: rgba(122, 43, 58, 0.4)) {
+    @include absolute-cover;
+    background-color: $color;
+}
+
+// Card mixins
+@mixin card-base {
+    background-color: $white;
+    border-radius: $border-radius-lg;
+    box-shadow: $shadow-whisper;
+    transition: $transition-smooth;
+    overflow: hidden;
+    border: 1px solid $pearl;
+}
+
+@mixin card-hover {
+    &:hover {
+        box-shadow: $shadow-medium;
+        transform: translateY(-4px);
+        border-color: $pomegranate-whisper;
+    }
+}
+
+// Form mixins
+@mixin form-input {
+    width: 100%;
+    padding: $space-4;
+    font-family: $font-secondary;
+    font-size: $text-base;
+    color: $ink;
+    background-color: $white;
+    border: 2px solid $pearl;
+    border-radius: $border-radius-md;
+    transition: $transition-smooth;
+    
+    &:focus {
+        outline: none;
+        border-color: $pomegranate-light;
+        box-shadow: 0 0 0 3px rgba(122, 43, 58, 0.1);
+        background-color: $cream-pure;
+    }
+    
+    &::placeholder {
+        color: $stone;
+        font-style: italic;
+    }
+}
